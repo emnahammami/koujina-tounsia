@@ -1,0 +1,6 @@
+{
+  "name": "What's in My Fridge?",
+  "description": "Plateforme culinaire tunisienne intelligente : recettes anti-gaspillage, suivi budget en dinars, nutrition personnalisée et observatoire des marchés avec carte de Tunisie par IA Hugging Face anti-spam (ruptures, prix élevés, bons plans).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
